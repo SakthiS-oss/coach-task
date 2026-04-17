@@ -1,0 +1,16 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; background: #0F0F1A; font-family: 'Nunito Sans', sans-serif; color: #E8E8F0; -webkit-font-smoothing: antialiased; }
+
+.app-shell { max-width: 430px; min-height: 100dvh; margin: 0 auto; background: #0F0F1A; display: flex; flex-direction: column; position: relative; }
+
+@media (min-width: 900px) {
+  .app-shell { max-width: 100%; }
+}
+
+button { font-family: 'Nunito Sans', sans-serif; }
+textarea, input, select { font-family: 'Nunito Sans', sans-serif; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 4px; }

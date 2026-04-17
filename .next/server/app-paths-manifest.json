@@ -1,0 +1,11 @@
+{
+  "/admin/tasks/page": "app/admin/tasks/page.js",
+  "/coach/settings/page": "app/coach/settings/page.js",
+  "/coach/questionnaire/page": "app/coach/questionnaire/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/questionnaires/page": "app/admin/questionnaires/page.js",
+  "/api/admin/questionnaires/route": "app/api/admin/questionnaires/route.js",
+  "/api/admin/tasks/route": "app/api/admin/tasks/route.js",
+  "/api/admin/coaches/route": "app/api/admin/coaches/route.js",
+  "/api/admin/templates/route": "app/api/admin/templates/route.js"
+}
